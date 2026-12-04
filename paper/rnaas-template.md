@@ -10,7 +10,7 @@ Word budget: title 20 · abstract 150 · 1 Introduction 150 · 2 Data 150 · 3 M
 
 **Title:** A short-timescale microlensing candidate in early Nancy Grace Roman Space Telescope Galactic Bulge data
 
-**Author:** NAME — Independent researcher, ORCID 0000-0000-0000-0000
+**Author:** Muhammed Emin Tetik — Independent researcher, ORCID 0000-0003-1742-4160
 
 **Abstract (≤150 words).** We report [ID], a [tE]-day microlensing candidate found in public Roman WFI [filter] data of the Galactic bulge taken during [commissioning / GBTDS season]. The event was found with catalog-free difference imaging and forced photometry, and survives checks against moving objects, detector persistence, subtraction residuals and known variables. A point-source point-lens fit gives t0 = [ ], tE = [ ] d and u0 = [ ]. Its timescale is consistent with a [free-floating planet / low-mass lens], but a single event of this kind cannot establish the lens mass. Light curve, fit and code are available at [Zenodo DOI].
 

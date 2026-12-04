@@ -4,7 +4,7 @@ Nancy Grace Roman Uzay Teleskobu'nun Galaktik Şişkin Zaman Alanı Taramasını
 
 > English: [README.md](README.md)
 
-**Durum:** iskelet. Henüz yayımlanmış aday yok.
+**Durum:** v0.1 — yöntem, yayın kontrol listesi ve biçimler, veriye bakılmadan önce yayımlandı. Henüz yayımlanmış aday yok.
 
 ## İçerik
 

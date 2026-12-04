@@ -4,7 +4,7 @@ Results, data products and code from an independent search for short microlensin
 
 > Türkçesi: [README.tr.md](README.tr.md)
 
-**Status:** skeleton. No candidates have been released yet.
+**Status:** v0.1 — method, release checklist and formats published before any data were examined. No candidates have been released yet.
 
 ## What is here
 

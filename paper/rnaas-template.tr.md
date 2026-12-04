@@ -12,7 +12,7 @@ Kelime bütçesi: başlık 20 · özet 150 · 1 Giriş 150 · 2 Veri 150 · 3 Y�
 
 **Başlık:** Erken Roman Galaktik Şişkin verisinde kısa zaman ölçekli bir mikromercek adayı
 
-**Yazar:** AD — Bağımsız araştırmacı, ORCID
+**Yazar:** Muhammed Emin Tetik — Bağımsız araştırmacı, ORCID 0000-0003-1742-4160
 
 **Özet.** [KİMLİK] adlı, [tE] günlük bir mikromercek adayını bildiriyoruz. Aday, Roman WFI'nin [filtre] filtresiyle [devreye alma / GBTDS sezonu] sırasında alınan herkese açık bulge verisinde bulundu. Katalogsuz fark görüntüleme ve zorlanmış fotometriyle bulundu; hareketli cisim, dedektör kalıcılığı, çıkarma kalıntısı ve bilinen değişken kontrollerinden geçti. PSPL uyumu t0, tE ve u0 değerlerini veriyor. Zaman ölçeği [serbest gezegen / düşük kütleli mercek] ile uyumlu, ama bu türden tek bir olay mercek kütlesini kanıtlayamaz. Işık eğrisi, uyum ve kod [Zenodo DOI] adresinde.
 
