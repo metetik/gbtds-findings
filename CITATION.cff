@@ -1,0 +1,13 @@
+# TODO before the first release: fill in the author's name and ORCID.
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite them as below."
+title: "gbtds-findings: short microlensing candidates in public Roman GBTDS data"
+type: software
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Independent researcher"
+license: MIT
+repository-code: "https://github.com/metetik/gbtds-findings"
+keywords: [microlensing, free-floating planets, Roman Space Telescope, GBTDS, difference imaging]
