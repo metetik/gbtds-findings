@@ -12,7 +12,7 @@ Nancy Grace Roman Uzay Teleskobu'nun Galaktik Şişkin Zaman Alanı Taramasını
 |---|---|
 | `candidates/` | Yayımlanan her aday için bir klasör: ışık eğrisi, uyum, kontroller, şekil. Bkz. [candidates/README.tr.md](candidates/README.tr.md). |
 | `docs/formats.md` | Işık eğrisi ve aday tablolarının sütun tanımları. |
-| `paper/` | Araştırma notu (RNAAS) şablonları. |
+| `paper/` | Araştırma notu (RNAAS) ve duyuru şablonları. |
 | `pipeline/` | Herkese açık kullanım için temizlenmiş analiz kodu (ilk yayından önce eklenir). |
 | `ACKNOWLEDGMENTS.md` | Roman ve MAST verisi için zorunlu teşekkür ve veri atfı metni. |
 | `CITATION.cff` | Bu reponun nasıl atıf alacağı. |
@@ -40,4 +40,4 @@ Roman'ın tüm bilim verisi özel kullanım süresi olmadan herkese açıktır v
 
 ## Lisans
 
-Kod: MIT (bkz. `LICENSE`). Veri ürünleri ve metin: CC BY 4.0.
+Kod: MIT (bkz. `LICENSE`). Veri ürünleri ve metin: CC BY 4.0 (bkz. `LICENSE-data.md`).

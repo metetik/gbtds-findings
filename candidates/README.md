@@ -12,6 +12,7 @@ Each released candidate gets its own folder, `candidates/<ID>/`, where the ID is
 | `figure.png` | Light curve with the fit and residuals, plus difference-image stamps at the peak. |
 | `used_observations.csv` | The observations used (input to the MAST DOI). |
 | `environment.txt` | Package versions and pipeline commit. |
+| `summary.tr.md` | A short Turkish summary for the announcement. |
 
 ## Release checklist (candidate, T2)
 

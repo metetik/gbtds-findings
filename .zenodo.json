@@ -2,7 +2,7 @@
   "title": "gbtds-findings: short microlensing candidates in public Roman GBTDS data",
   "upload_type": "software",
   "description": "Results, data products and code from an independent search for short microlensing events, including free-floating planet candidates, in public Nancy Grace Roman Space Telescope Galactic Bulge Time Domain Survey data.",
-  "creators": [{"name": "TODO, TODO", "affiliation": "Independent researcher", "orcid": "0000-0000-0000-0000"}],
+  "creators": [{"name": "Tetik, Muhammed Emin", "affiliation": "Independent researcher", "orcid": "0000-0000-0000-0000"}],
   "license": "MIT",
   "keywords": ["microlensing", "free-floating planets", "Roman Space Telescope", "GBTDS", "difference imaging"]
 }

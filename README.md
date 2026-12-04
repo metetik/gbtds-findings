@@ -12,7 +12,7 @@ Results, data products and code from an independent search for short microlensin
 |---|---|
 | `candidates/` | One folder per released candidate: light curve, fit, checks, figure. See [candidates/README.md](candidates/README.md). |
 | `docs/formats.md` | Column definitions for light curves and candidate tables. |
-| `paper/` | Research Note templates (RNAAS). |
+| `paper/` | Research Note (RNAAS) and announcement templates. |
 | `pipeline/` | The analysis code, cleaned for public use (added before the first release). |
 | `ACKNOWLEDGMENTS.md` | Required acknowledgment and data-citation text for Roman and MAST data. |
 | `CITATION.cff` | How to cite this repository. |
@@ -40,4 +40,4 @@ All Roman science data are public with no exclusive-access period and are served
 
 ## License
 
-Code: MIT (see `LICENSE`). Data products and text: CC BY 4.0.
+Code: MIT (see `LICENSE`). Data products and text: CC BY 4.0 (see `LICENSE-data.md`).

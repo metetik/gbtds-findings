@@ -12,6 +12,7 @@ Yayımlanan her aday kendi klasörünü alır: `candidates/<KİMLİK>/`. Kimlik 
 | `figure.png` | Uyum ve kalıntılarla ışık eğrisi; tepedeki fark görüntüsü pulları. |
 | `used_observations.csv` | Kullanılan gözlemler (MAST DOI'sinin girdisi). |
 | `environment.txt` | Paket sürümleri ve boru hattının commit'i. |
+| `summary.tr.md` | Duyuru için kısa Türkçe özet. |
 
 ## Yayın kontrol listesi (aday, T2)
 
