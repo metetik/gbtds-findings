@@ -1,5 +1,7 @@
 # gbtds-findings
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24845645.svg)](https://doi.org/10.5281/zenodo.24845645)
+
 Results, data products and code from an independent search for short microlensing events, including free-floating planet candidates, in public data from the Nancy Grace Roman Space Telescope Galactic Bulge Time Domain Survey (GBTDS).
 
 > Türkçesi: [README.tr.md](README.tr.md)

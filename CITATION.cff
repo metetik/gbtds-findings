@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use these results or this code, please cite them as below."
 title: "gbtds-findings: short microlensing candidates in public Roman GBTDS data"
 type: software
+doi: "10.5281/zenodo.24845645"
 authors:
   - family-names: "Tetik"
     given-names: "Muhammed Emin"

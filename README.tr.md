@@ -1,5 +1,7 @@
 # gbtds-findings
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24845645.svg)](https://doi.org/10.5281/zenodo.24845645)
+
 Nancy Grace Roman Uzay Teleskobu'nun Galaktik Şişkin Zaman Alanı Taramasının (GBTDS) herkese açık verisinde kısa mikromercek olaylarını, serbest gezegen adayları dahil, arayan bağımsız bir çalışmanın sonuçları, veri ürünleri ve kodu.
 
 > English: [README.md](README.md)
