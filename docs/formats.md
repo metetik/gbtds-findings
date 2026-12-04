@@ -23,6 +23,8 @@ One row per epoch at the candidate position.
 
 Flux units are stated in each release's `fit.json` (`flux_unit`).
 
+The `classifier` object in `fit.json` holds TabPFN outputs and is licensed under CC BY-NC 4.0 (non-commercial); every other field is CC BY 4.0. See `LICENSE-data.md`.
+
 ## `fit.json`
 
 ```json
@@ -34,7 +36,7 @@ Flux units are stated in each release's `fit.json` (`flux_unit`).
   "f_source": 0.0, "f_blend": 0.0,
   "errors": {"t0": 0.0, "tE": 0.0, "u0": 0.0},
   "chi2_dof": 0.0, "n_epochs": 0,
-  "classifier": {"method": "tabpfn", "p_microlensing": 0.0},
+  "classifier": {"method": "tabpfn", "p_microlensing": 0.0, "license": "CC-BY-NC-4.0"},
   "flux_unit": "",
   "level": "T2"
 }

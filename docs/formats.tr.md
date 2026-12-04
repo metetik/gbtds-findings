@@ -23,6 +23,8 @@ Aday konumunda her epoch için bir satır.
 
 Akı birimi her yayının `fit.json` dosyasında yazar (`flux_unit`).
 
+`fit.json` içindeki `classifier` nesnesi TabPFN çıktısı taşır ve CC BY-NC 4.0 (ticari olmayan) ile lisanslıdır; öteki bütün alanlar CC BY 4.0'dır. Bkz. `LICENSE-data.tr.md`.
+
 ## `fit.json`
 
-Alanlar İngilizce sürümdeki örnekle aynıdır: kimlik, konum (`ra`, `dec`), model (PSPL), `t0`, `tE`, `u0`, kaynak ve karışım akısı, belirsizlikler, `chi2_dof`, epoch sayısı, sınıflandırıcı ve olasılığı, akı birimi ve kanıt düzeyi (`level`: T2 ya da T3).
+Alanlar İngilizce sürümdeki örnekle aynıdır: kimlik, konum (`ra`, `dec`), model (PSPL), `t0`, `tE`, `u0`, kaynak ve karışım akısı, belirsizlikler, `chi2_dof`, epoch sayısı, sınıflandırıcı ve olasılığı (`classifier`, CC BY-NC 4.0), akı birimi ve kanıt düzeyi (`level`: T2 ya da T3).

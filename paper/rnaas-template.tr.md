@@ -35,4 +35,4 @@ Kelime bütçesi: başlık 20 · özet 150 · 1 Giriş 150 · 2 Veri 150 · 3 Y�
 
 **Veri erişimi.** Bu reponun yayınının Zenodo DOI'si ve MAST veri DOI'si.
 
-**Kaynaklar.** Paczyński (1986); Alard & Lupton (1998); Roman User Documentation (2022-); TabPFN; Roman çekirdek topluluk taramaları raporu (arXiv:2505.10574).
+**Kaynaklar.** Paczyński (1986); Alard & Lupton (1998); Roman User Documentation (2022-); TabPFN-3.5 teknik raporu (arXiv:2609.17895); Roman çekirdek topluluk taramaları raporu (arXiv:2505.10574).

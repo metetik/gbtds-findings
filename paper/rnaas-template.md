@@ -33,4 +33,4 @@ Word budget: title 20 · abstract 150 · 1 Introduction 150 · 2 Data 150 · 3 M
 
 **Data availability.** Zenodo DOI of this repository's release; MAST data DOI.
 
-**References.** Paczyński (1986); Alard & Lupton (1998); Roman User Documentation (2022-); TabPFN; the Roman Core Community Survey report (arXiv:2505.10574).
+**References.** Paczyński (1986); Alard & Lupton (1998); Roman User Documentation (2022-); TabPFN-3.5 technical report (arXiv:2609.17895); the Roman Core Community Survey report (arXiv:2505.10574).

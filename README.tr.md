@@ -42,4 +42,4 @@ Roman'ın tüm bilim verisi özel kullanım süresi olmadan herkese açıktır v
 
 ## Lisans
 
-Kod: MIT (bkz. `LICENSE`). Veri ürünleri ve metin: CC BY 4.0 (bkz. `LICENSE-data.md`).
+Kod: MIT (bkz. `LICENSE`). Veri ürünleri ve metin: CC BY 4.0; TabPFN sınıflandırıcı çıktıları ise CC BY-NC 4.0 (bkz. `LICENSE-data.tr.md`). TabPFN bu repoda yer almaz; Prior Labs tarafından ticari olmayan kullanım için ayrıca lisanslanır.

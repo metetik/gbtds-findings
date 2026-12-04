@@ -42,4 +42,4 @@ All Roman science data are public with no exclusive-access period and are served
 
 ## License
 
-Code: MIT (see `LICENSE`). Data products and text: CC BY 4.0 (see `LICENSE-data.md`).
+Code: MIT (see `LICENSE`). Data products and text: CC BY 4.0, except TabPFN classifier outputs, which are CC BY-NC 4.0 (see `LICENSE-data.md`). TabPFN is not included; it is licensed separately by Prior Labs for non-commercial use.
